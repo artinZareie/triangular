@@ -1,0 +1,11 @@
+[package]
+name = "triangular"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+image = "0.25"
+macroquad = "0.4"
+rand = "0.9"
+clap = { version = "4", features = ["derive"] }
+rayon = "1.10"
